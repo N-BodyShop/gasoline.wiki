@@ -1,12 +1,13 @@
 # Common Crashes
 Here are a few common crashes that can occur, and suggestions for dealing with them.
+
 *** 
 ```The assert subroutine failed: pkd->nLocal < pkd->nStore, file pkd.c, line 4278```
 
 If you are forming stars, there are more stars formed than you have space for.
 Try increasing `dExtraStore`.  Sometimes, however this won't work because
 although the total memory is enough, a processor has too many particles on it to
-fit in any more stars.  In this case, you need to edit pst.c: _pstRootSplit().
+fit in any more stars.  In this case, you need to edit `pst.c: _pstRootSplit()`.
 At about line 762 is `#define NUM_SAFETY = 64;`  Change this to a larger number.
 
 ***
