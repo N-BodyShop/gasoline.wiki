@@ -64,7 +64,7 @@ or
 
 This depends on which version of mdl is being run.  This happens in the SPH
 calculation if the cache is too small to hold all the neighbors of a particle.
-Increasing the cache size (MDL_CACHE_SIZE define at the top of mdl.h) is a way
+Increasing the cache size (`MDL_CACHE_SIZE` define at the top of mdl.h) is a way
 to fix the symptom, but the underlying trouble is a particle with an excessive
 number of neighbors.
 
