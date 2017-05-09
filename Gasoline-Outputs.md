@@ -9,7 +9,7 @@ containing the length of each record in bytes.  This also serves as a
 
 The format of each record of the file will be:
 
-iOrderStar, iOrderGas, timeform, rform[3], vform[3], massForm, rhoform, Tempform
+```iOrderStar, iOrderGas, timeform, rform[3], vform[3], massForm, rhoform, Tempform```
 
 The iOrders are int's and the rest of the values are DOUBLE's.
 
@@ -20,6 +20,6 @@ everytime we do an output or a checkpoint.
 Events will be accumulated on each processor in a buffer, which will
 be flushed to disk (serially) and reset at the above intervals.
 
-A record will be made in stfmFormStars(), except for the iOrderStar.
-iOrderStar will be set in pkdNewOrder().
+A record will be made in `stfmFormStars()`, except for the `iOrderStar`.
+`iOrderStar` will be set in `pkdNewOrder()`.
 
