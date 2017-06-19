@@ -1,0 +1,22 @@
+# Initial Conditions and Parameter File
+
+Gasoline requires a pair of files to begin a simulation: an initial condition
+which contains the initial properties of the gas/star/dark matter particles to
+be evolved, and a parameter file that configures the simulation options.
+Parameters can also be passed on the command line, but parameter files are
+preferred for better reproducibility.  In the simplest case, you can run
+gasoline with the parameter file as the first command line argument:
+
+```./gasoline simulation.param```
+
+Generally, you will also want to run in parallel, using mpirun and 64 cores, for
+example:
+
+```mpirun -np 64 ./gasoline simulation.param```
+
+# Parameters
+
+The parameters used in both Gasoline and
+[ChaNGa](https://github.com/N-BodyShop/changa) are compatible with each other.
+You can find the description of these parameters
+[here](https://github.com/N-BodyShop/changa-gasoline-docs/wiki/Runtime-Parameters).
