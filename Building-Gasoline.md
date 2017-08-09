@@ -72,3 +72,26 @@ the `null` mdl platform.
 
 When make completes building gasoline, you should have an executable called
 `gasoline` in your source directory.  You are now ready to run Gasoline!
+
+# Building Gasoline with Grackle cooling support
+Currently, Gasoline only supports Grackle 2.1.  To build Gasoline with Grackle cooling, first fetch the code:
+```
+hg clone https://bitbucket.org/grackle/grackle
+```
+Then make sure you are on the `grackle-2.1` tag:
+```
+hg update grackle-2.1
+```
+Instructions on building grackle can be found on the [grackle website](https://grackle.readthedocs.io/en/grackle-3.0/Installation.html)
+
+Once your grackle install is working, run a `make install` to put the library somewhere you have permissions to write (the default is `~/local`).
+
+You then simply need to set up your Makefile to use grackle:
+
+```
+COOLING_OBJ = cooling_grackle.o                                                                              
+COOLING_DEF = -DCOOLING_GRACKLE -I/path/to/grackle_header_directory
+COOLING_LIB = /path/to/libgrackle.so -lhdf5
+
+```
+Then, compile as usual and you should have a Gasoline build with Grackle cooling!
