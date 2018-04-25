@@ -5,6 +5,4 @@ code repository, and the initial condition binaries can be downloaded here.
 
 Initial Condition | Parameter File | Description
 ------------------|----------------|------------
-[AGORA.bin](http://www.gasoline-code.com/ICs/AGORA.bin) | agora.param | AGORA
-Isolated disc
-
+[AGORA.bin](http://www.gasoline-code.com/ICs/AGORA.bin) | agora.param | AGORA Isolated disc
