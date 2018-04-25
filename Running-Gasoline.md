@@ -20,3 +20,6 @@ The parameters used in both Gasoline and
 [ChaNGa](https://github.com/N-BodyShop/changa) are compatible with each other.
 You can find the description of these parameters
 [here](https://github.com/N-BodyShop/changa-gasoline-docs/wiki/Runtime-Parameters).
+
+You can get some example intial conditions and parameter files from the wiki
+page on [Initial Conditions](https://github.com/N-BodyShop/changa-gasoline-docs/wiki/Example-ICs).
