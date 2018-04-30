@@ -14,6 +14,8 @@ example:
 
 ```mpirun -np 64 ./gasoline simulation.param```
 
+If you are running with metal cooling, you will need to copy the file ```cooltable_xdr```, which contains the pre-calculated cooling rates, to your run directory.
+
 # Parameters
 
 The parameters used in both Gasoline and
